@@ -2,6 +2,19 @@
 
 > **Monorepo** for discovering, classifying, and safely decommissioning zombie APIs in regulated environments (banking, fintech, healthcare).
 
+## Attribution & Risk Index
+
+The **Risk Index (RI)** formula and scoring model used in this project  
+(`RI = (S × E) × (V / A)`) is original work by **[Your Name]**.
+
+If you use the formula, the scoring logic, or any derived version in a paper,  
+product, or another project, you **must** credit:
+
+> Risk Index formula by [Your Name] – Zombie API Defence Platform  
+> https://github.com/wimpyelio/zombie-api-defence-platform
+
+The rest of the codebase is available under the Apache License 2.0.
+
 ## Overview
 
 Banks accumulate APIs that are reachable but unmaintained — no owner, no rate limiting, legacy auth, bypassing modern WAF. These **zombie APIs** are the attack surface regulators flag and attackers exploit.
