@@ -5,7 +5,7 @@
 ## Attribution & Risk Index
 
 The **Risk Index (RI)** formula and scoring model used in this project  
-(`RI = (S × E) × (V / A)`) is original work by **[Your Name]**.
+(`RI = (S × E) × (V / A)`) is original work by **Aditya Patel**.
 
 If you use the formula, the scoring logic, or any derived version in a paper,  
 product, or another project, you **must** credit:
