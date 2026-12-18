@@ -208,8 +208,7 @@ GitHub Actions (`.github/workflows/ci.yml`):
 
 ## License
 
-Apache 2.0 — see [LICENSE](LICENSE)
-
+This project is licensed under the [Apache License 2.0](LICENSE).
 ---
 
 *Built for regulated environments where zombie APIs aren't just technical debt — they're regulatory risk.*
