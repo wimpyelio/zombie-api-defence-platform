@@ -5,12 +5,12 @@
 ## Attribution & Risk Index
 
 The **Risk Index (RI)** formula and scoring model used in this project  
-(`RI = (S × E) × (V / A)`) is original work by **Aditya Patel**.
+(`RI = (S × E) × (V / A)`) is original work by **Aditya Patel/wimpyelio**.
 
 If you use the formula, the scoring logic, or any derived version in a paper,  
 product, or another project, you **must** credit:
 
-> Risk Index formula by [Your Name] – Zombie API Defence Platform  
+> Risk Index formula by Aditya Patel – Zombie API Defence Platform  
 > https://github.com/wimpyelio/zombie-api-defence-platform
 
 The rest of the codebase is available under the Apache License 2.0.
